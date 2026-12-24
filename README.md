@@ -1,6 +1,6 @@
 # Booking request system
 
-Guests ask for a hotel room through a form in Arabic, and the team answers them from one screen. I built it for a client in the travel business.
+Guests ask for a hotel room through a form in Arabic, and the team answers them from one screen. I built it in March 2026 for a client in the travel business.
 
 ## Before and after
 
